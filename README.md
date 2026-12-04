@@ -1,6 +1,6 @@
 # Ciao, sono Carmine
 
-Full stack developer in una web agency, full remote da Verbania. Lavoro soprattutto con PHP, Laravel, Vue.js e MySQL: siti, e-commerce e un CMS aziendale in Laravel, più la manutenzione di oltre 100 siti dei clienti.
+Full stack developer, full remote da Verbania. Lavoro soprattutto con PHP, Laravel, Vue.js e MySQL: siti, e-commerce e un CMS aziendale in Laravel, più la manutenzione di oltre 100 siti dei clienti.
 
 ## Come lavoro con gli agenti AI
 
